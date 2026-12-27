@@ -91,7 +91,7 @@ Release signing reads `android/key.properties` pointing to a keystore outside th
 | :--- | :--- |
 | **Application ID** | `com.example.kyedae` |
 | **Min / target SDK** | 24 (Android 7.0) / 36 |
-| **License** | [MIT](LICENSE) |
+| **License** | [GPLv3](LICENSE) |
 | **Source tag** | Each release is tagged with its version name |
 | **Language** | Dart (Flutter). Python is used only for offline pack generation. |
 
@@ -102,7 +102,7 @@ Release signing reads `android/key.properties` pointing to a keystore outside th
 | **UI** | Flutter with Material Design 3 |
 | **Persistence** | Drift (SQLite) for progress and cards; local files for `.opus` audio |
 | **SRS Engine** | Custom Dart SM-2 implementation |
-| **Audio** | Local `.opus` playback at 1.0x and 0.75x speeds |
+| **Audio** | Local `.opus` playback |
 | **Packs** | Remote `manifest.json` + SHA-256 verified `.zip` releases |
 
 ## License
