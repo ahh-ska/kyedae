@@ -1,3 +1,4 @@
+<div align="center">
 <img src="assets/icon/icon_without.png" alt="Kyedae logo" width="96" />
 
 # Kyedae
