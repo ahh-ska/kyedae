@@ -19,7 +19,7 @@
 
 ---
 
-Kyedae is an offline-first Android vocabulary app built in Flutter around C. K. Ogden's 850 Basic English words across 10 languages. Everything stays on your device in a local SQLite database. There are no accounts, ads, analytics, crash reporters, or Google Play Services dependencies.
+Kyedae is an offline Android vocabulary app built in Flutter around C. K. Ogden's 850 Basic English words across 10 languages. Everything stays on your device in a local SQLite database. There are no accounts, ads, analytics, crash reporters, or Google Play Services dependencies.
 
 <p align="center">
   <img src="assets/screenshots/sc1.png" width="15%" alt="Language Packs" />
