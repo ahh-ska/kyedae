@@ -13,7 +13,7 @@
 ![platform](https://img.shields.io/badge/Android-7.0%2B-brightgreen)
 ![telemetry](https://img.shields.io/badge/telemetry-zero-blue)
 
-**[Install](#install) · [What it does](#what-it-does) · [Privacy](#privacy) · [Build](#build-from-source) · [Contributing](#contributing) · [Report a bug](https://github.com/ahh-ska/Kyedae/issues)**
+**[Install](#install) · [What it does](#what-it-does) · [Privacy](#privacy) · [Build](#build-from-source) · [Report a bug](https://github.com/ahh-ska/Kyedae/issues)**
 
 </div>
 
