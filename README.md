@@ -1,5 +1,3 @@
-<img width="1917" height="1197" alt="image" src="https://github.com/user-attachments/assets/e983f7e6-88bc-4148-829a-ddcad84494ab" /><div align="center">
-
 <img src="assets/icon/icon_without.png" alt="Kyedae logo" width="96" />
 
 # Kyedae
