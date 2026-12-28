@@ -105,7 +105,7 @@ Release signing reads `android/key.properties` pointing to a keystore outside th
 
 ## License
 
-See the [LICENSE](LICENSE) file for details.
+See the [LICENSE](LICENSE) file for details. Logo by [@sumanjabin2020](https://github.com/sumanjabin2020).
 
 <div align="center">
   <img src="assets/icon/icon_without.png" alt="Kyedae" width="40" /><br/>
