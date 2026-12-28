@@ -1,4 +1,4 @@
-package com.example.kyedae
+package io.github.ahhska.kyedae
 
 import android.app.Activity
 import android.content.ContentValues
