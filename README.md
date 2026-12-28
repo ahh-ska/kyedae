@@ -36,9 +36,8 @@ Requires Android 7.0 (API 24) or newer.
 | Source | Status | How to get it |
 | :--- | :--- | :--- |
 | **GitHub Releases** | Available | Download the latest `Kyedae-v*.apk` from [Releases](https://github.com/ahh-ska/Kyedae/releases) |
-| **Obtainium** | Available | Add `https://github.com/ahh-ska/Kyedae` as an app source |
 
-GitHub Releases and Obtainium serve the same signed APK, so they update over each other cleanly. Each release includes a SHA-256 checksum.
+Each release includes a SHA-256 checksum.
 
 After installing:
 1. Open **Kyedae**.
@@ -48,25 +47,25 @@ After installing:
 ## What it does
 
 ### Learning & SRS
-* Uses C. K. Ogden's 850 Basic English words grouped across five categories into 10-word lessons.
-* Schedules reviews with a standalone SM-2 spaced-repetition engine written in Dart.
-* Includes flashcards, quizzes, progress stats, and local streak tracking.
-* Plays local `.opus` audio for every word.
+- Uses C. K. Ogden's 850 Basic English words grouped across five categories into 10-word lessons.
+- Schedules reviews with a standalone SM-2 spaced-repetition engine written in Dart.
+- Includes flashcards, quizzes, progress stats, and local streak tracking.
+- Plays local `.opus` audio for every word.
 
 ### Language Packs
-* Supports 10 languages: German (`de`), Dutch (`nl`), Spanish (`es`), Russian (`ru`), French (`fr`), Italian (`it`), Swedish (`sv`), Korean (`ko`), Chinese (`zh`), and Japanese (`ja`).
-* Packs are hosted separately in [kyedaeapp/kyedae-packs](https://github.com/kyedaeapp/kyedae-packs) as SHA-256 verified zip archives.
-* You can download only the languages you need, update them in place, or delete them to free up space.
+- Supports 10 languages: German (`de`), Dutch (`nl`), Spanish (`es`), Russian (`ru`), French (`fr`), Italian (`it`), Swedish (`sv`), Korean (`ko`), Chinese (`zh`), and Japanese (`ja`).
+- Packs are hosted separately in [kyedaeapp/kyedae-packs](https://github.com/kyedaeapp/kyedae-packs) as SHA-256 verified zip archives.
+- You can download only the languages you need, update them in place, or delete them to free up space.
 
 ### Customization & Backups
-* Material Design 3 interface with customizable color themes.
-* Manual per-language JSON backup export and import.
+- Material Design 3 interface with customizable color themes.
+- Manual per-language JSON backup export and import.
 
 ## Privacy
 
-* No analytics, crash reporting SDKs, Firebase, or Google Play Services.
-* All study data, settings, and downloaded packs stay inside the app's local storage.
-* Network access is only used when you manually download or check for language pack updates from GitHub Releases.
+- No analytics, crash reporting SDKs, Firebase, or Google Play Services.
+- All study data, settings, and downloaded packs stay inside the app's local storage.
+- Network access is only used when you manually download or check for language pack updates from GitHub Releases.
 
 Full privacy policy: [kyedaeapp.github.io/kyedae-packs](https://kyedaeapp.github.io/kyedae-packs/).
 
@@ -75,7 +74,7 @@ Full privacy policy: [kyedaeapp.github.io/kyedae-packs](https://kyedaeapp.github
 Requires the [Flutter SDK](https://docs.flutter.dev/get-started/install) and Android SDK (API 24+).
 
 ```bash
-git clone https://github.com/ahh-ska/Kyedae.git
+git clone [https://github.com/ahh-ska/Kyedae.git](https://github.com/ahh-ska/Kyedae.git)
 cd Kyedae
 flutter pub get
 dart run build_runner build --delete-conflicting-outputs
