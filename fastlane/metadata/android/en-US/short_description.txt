@@ -1,0 +1,1 @@
+﻿Offline-first spaced-repetition vocabulary app for 850 Basic English words.

@@ -1,0 +1,7 @@
+﻿Kyedae is an offline-first vocabulary and spaced-repetition (SRS) app built around C.K. Ogden's 850 Basic English words across 10 languages: Japanese, Korean, Chinese, German, Dutch, Spanish, Russian, French, Italian, and Swedish.
+
+Features:
+- Custom SM-2 spaced-repetition engine stored locally in SQLite
+- Downloadable, SHA-256 verified offline language packs with .opus audio
+- Zero user accounts, zero logins, zero telemetry or analytics
+- Material Design 3 interface

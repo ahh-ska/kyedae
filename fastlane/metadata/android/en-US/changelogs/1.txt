@@ -1,0 +1,1 @@
+﻿Initial release of Kyedae with offline SM-2 spaced repetition and support for 10 downloadable language packs.
