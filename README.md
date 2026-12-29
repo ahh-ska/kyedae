@@ -12,7 +12,7 @@
 ![platform](https://img.shields.io/badge/Android-7.0%2B-brightgreen)
 ![telemetry](https://img.shields.io/badge/telemetry-zero-blue)
 
-**[Install](#install) · [What it does](#what-it-does) · [Privacy](#privacy) · [Build](#build-from-source) · [Report a bug](https://github.com/ahh-ska/Kyedae/issues)**
+**[Install](#install) · [Orion Store](https://rookieenough.github.io/Orion-Data/app/?id=kyedae) · [What it does](#what-it-does) · [Privacy](#privacy) · [Build](#build-from-source) · [Report a bug](https://github.com/ahh-ska/Kyedae/issues)**
 
 </div>
 
@@ -36,6 +36,7 @@ Requires Android 7.0 (API 24) or newer.
 | Source | Status | How to get it |
 | :--- | :--- | :--- |
 | **GitHub Releases** | Available | Download the latest `Kyedae-v*.apk` from [Releases](https://github.com/ahh-ska/Kyedae/releases) |
+| **Orion Store** | Available | Get it on [Orion Store](https://rookieenough.github.io/Orion-Data/app/?id=kyedae) |
 
 Each release includes a SHA-256 checksum.
 
